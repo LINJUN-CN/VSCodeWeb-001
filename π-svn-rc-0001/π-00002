@@ -1,0 +1,10 @@
+
+
+
+
+
+空间-001： https://github.com/LINJUN-CN/VSCodeWeb-001.git
+空间-002： Notion-001
+如果你的 Notion 个人空间已经增加了 Git 同步能力，那么 Notion + GitHub + VS Code Web 就可以形成一套比较完整的知识管理体系。
+但需要区分：Notion 的 Git 同步究竟是同步 Notion 页面内容、Markdown 文件，还是 Git 仓库的双向同步。这三者并不完全相同。
+
