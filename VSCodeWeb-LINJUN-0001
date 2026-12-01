@@ -1,0 +1,5 @@
+贵州燃气集团智慧场站安全管理平台-对外(特殊作业管理系统)提供上报数据地址：
+鉴权地址：http://172.18.41.41:18081/esb/security/token/authorize_token
+鉴权样例：http://172.18.41.41:18081/esb/security/token/authorize_token?username=zdzy01&password=70B0E257F463C1A54E1A090C364740AB&ts=2026-03-12 09:51:30
+上报数据接口地址；http://172.18.41.41:18081/api/data/submission/uploadOperationRecords
+数据删除地址：http://172.18.41.41:18081/api/data/deleteOperationRecord
