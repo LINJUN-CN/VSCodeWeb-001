@@ -1,7 +1,7 @@
 
 <!-- markdownlint-disable -->
 --重大作业平台
- 
+ WYSIWYG Markdown for VS Code
 select  *  from  T_TB_STATION_OPERATION_RECORDS T    
   WHERE DATE_FORMAT(T.creatorTime, '%Y%m') = DATE_FORMAT(CURDATE(), '%Y%m')  -- 查询本月所有数据
 --  WHERE YEAR(T.creatorTime) = YEAR(CURDATE())  -- 查询本年所有数据
