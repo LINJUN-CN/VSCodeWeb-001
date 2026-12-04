@@ -1,13 +1,13 @@
 
 <!-- markdownlint-disable -->
 --重大作业平台
-1
+ 
 select  *  from  T_TB_STATION_OPERATION_RECORDS T    
   WHERE DATE_FORMAT(T.creatorTime, '%Y%m') = DATE_FORMAT(CURDATE(), '%Y%m')  -- 查询本月所有数据
 --  WHERE YEAR(T.creatorTime) = YEAR(CURDATE())  -- 查询本年所有数据
 and   T.Station_Sid = 'HXYJTFCBZ'
 -- and  T.workApplicationUnit_name like '%花溪%'    
--- WHERE T.Company_Name is not null
+-- WHERE T.Company_Name is not null 
 -- where  T.id in ('837300514759647685','837305559492338117','837305982328512965')
 ORDER BY T.creatorTime  DESC;    -- workApplicationTime  计划开始时间   创建时间    creatorTime  
 
