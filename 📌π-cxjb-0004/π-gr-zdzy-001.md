@@ -1,5 +1,14 @@
 
 <!-- markdownlint-disable -->
+安全管理平台--wyh
+W76a83201@
+20260407更新：
+账号：18984107807
+密码：Kwe124888@
+安全管理平台-yl
+账号：18785013105
+密码：Aqglb123.
+
 --重大作业平台
  
 select  *  from  T_TB_STATION_OPERATION_RECORDS T    
