@@ -24,7 +24,7 @@ and   T.Station_Sid = 'HXYJTFCBZ'
 -- and  T.workApplicationUnit_name like '%花溪%'    
 -- WHERE T.Company_Name is not null 
 -- where  T.id in ('837300514759647685','837305559492338117','837305982328512965')
-ORDER BY T.creatorTime  DESC;    -- workApplicationTime  计划开始时间   创建时间    creatorTime  
+ORDER BY   T.creatorTime  DESC;    -- workApplicationTime  计划开始时间   创建时间    creatorTime  
 
 
 -- 贵州燃气集团贵阳市燃气有限公司   1101    花溪应急储配站   HXYJTFCBZ               花溪LNG应急调峰站
