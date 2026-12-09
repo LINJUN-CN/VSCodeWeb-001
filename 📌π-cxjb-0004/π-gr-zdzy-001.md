@@ -12,6 +12,7 @@ W76a83201@
 
 --重大作业平台
  
+ 
 select  *  from  T_TB_STATION_OPERATION_RECORDS T    
   WHERE DATE_FORMAT(T.creatorTime, '%Y%m') = DATE_FORMAT(CURDATE(), '%Y%m')  -- 查询本月所有数据
 --  WHERE YEAR(T.creatorTime) = YEAR(CURDATE())  -- 查询本年所有数据
@@ -24,7 +25,11 @@ ORDER BY T.creatorTime  DESC;    -- workApplicationTime  计划开始时间   �
 
 -- 贵州燃气集团贵阳市燃气有限公司   1101    花溪应急储配站   HXYJTFCBZ               花溪LNG应急调峰站
 -- 贵州燃气（集团）习水县金桥燃气有限公司   1126   习水金桥两河口综合储配站   XSZHZ
--- 创建时间    creatorTime  1)公司名称    Company_Name  2)公司标识    Company_Sid  3)场站名称    Station_Name  4)场站标识    Station_Sid”  
+-- 创建时间    creatorTime   1
+   公司名称    Company_Name  2
+   公司标识    Company_Sid   3
+   场站名称    Station_Name  4
+   场站标识    Station_Sid
 
 
 贵州燃气集团智慧场站安全管理平台-对外(特殊作业管理系统)提供上报数据地址：
