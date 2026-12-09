@@ -15,9 +15,8 @@ W76a83201@
 1.贵燃123调度平台年度运维总结报告
 2.10月、11月、12月、季度；
 
---重大作业平台
- 
- 
+--重大作业平台[安全管理部]  上报接口数据表  
+
 select  *  from  T_TB_STATION_OPERATION_RECORDS T    
   WHERE DATE_FORMAT(T.creatorTime, '%Y%m') = DATE_FORMAT(CURDATE(), '%Y%m')  -- 查询本月所有数据
 --  WHERE YEAR(T.creatorTime) = YEAR(CURDATE())  -- 查询本年所有数据
